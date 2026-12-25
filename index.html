@@ -1,0 +1,33 @@
+<!doctype html>
+<html class="sim" lang="fr" data-cat="loisirs" data-hk-skip="map compass pause" data-lod="5">
+<head>
+  <meta charset="UTF-8" />
+<meta name="version" content="1.0.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Drift Zen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/theme.css" />
+  <link rel="stylesheet" href="./assets/simulateur.css" />
+  <script src="./assets/loader.js" data-name="Drift Zen" data-driving="drift-zone" data-description="Épreuve de gymkhana : glisse, enchaîne et frôle les cônes sans les toucher avant la fin du chrono." data-controls="# Touches de base|Z S Q D / flèches : conduire|R : recommencer|C : changer de vue (dessus, poursuite, capot)|Échap : pause|# Touches du jeu|Espace : frein à main|M : son|Manette : RT gaz · LT frein · stick gauche direction · A frein à main · X recommencer · Start pause" data-preload="../../assets/models/ferrari-458.glb"></script>
+  <script src="./assets/driving-base.js"></script>
+  <script src="https://yoannservices.github.io/assets/site.js" data-project="loisirs/drift-zen/index.html"></script>
+  <script src="./assets/gamepad.js" data-profile="none" data-cam="0"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <div id="time">2:00</div>
+    <div id="score-box"><small>SCORE</small> <span id="score">0000000</span></div>
+    <div id="chain"></div>
+  </div>
+  <div id="meter"><span id="speed">0</span> KM/H · <span id="angle">0</span>°</div>
+  <div id="hint">ZQSD / flèches ROULER · ESPACE FREIN · R RECOMMENCER · ÉCHAP PAUSE · M SON</div>
+  <div id="popups"></div>
+  <div id="overlay"><div id="card" class="cab"><p class="loading">Chargement…</p></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"}}</script>
+<script type="module" src="./assets/three-compat.js" data-scripts="src/config/carConfig.js,src/config/scoreConfig.js,src/config/obstacles.js,src/config/viewConfig.js,src/systems/Car.js,src/systems/Collision.js,src/systems/Score.js,src/systems/Input.js,src/systems/Obstacles.js,src/map.js,./assets/building-kit.js,./assets/props-kit.js,src/render/Stage.js,src/render/CarMesh.js,src/render/CameraRig.js,src/render/Skids.js,src/render/Smoke.js,src/audio.js,src/hud.js,src/game.js,src/main.js"></script>
+</body>
+</html>
