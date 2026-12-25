@@ -1,6 +1,6 @@
 # Drift Zen
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Drift Zone (clés de sauvegarde inchangées).
 
@@ -35,7 +35,7 @@ Manette supportée.
 Servir le dossier `public/web/` puis ouvrir `loisirs/drift-zen/index.html` (modules ES : le double-clic ne marche pas) :
 
 ```
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
 ## Arborescence
